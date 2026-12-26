@@ -1,5 +1,7 @@
 # pi-groknight
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 **GrokNight** theme for [pi](https://github.com/earendil-works/pi-coding-agent) — a faithful port of xAI [Grok Build](https://github.com/xai-org/grok-build)'s default dark theme (`groknight` / `grok-night` / `dark`).
 
 > Palette extracted from the grok-build sources:

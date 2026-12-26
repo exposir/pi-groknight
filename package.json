@@ -10,7 +10,7 @@
     "groknight",
     "tokyo-night"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "pi": {
     "themes": ["./themes"]
   }
