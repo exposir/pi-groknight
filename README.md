@@ -79,4 +79,4 @@ After installing, run `/settings` in pi and pick **groknight** under Theme, or s
 
 ## License
 
-MIT. Ported from [xai-org/grok-build](https://github.com/xai-org/grok-build) (Apache-2.0); the palette is xAI's.
+[MITNC-1.1](LICENSE). Ported from [xai-org/grok-build](https://github.com/xai-org/grok-build) (Apache-2.0); the palette is xAI's.
